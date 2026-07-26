@@ -1,0 +1,7 @@
+# Build artifacts
+*.o
+student_management_system
+student_management_system.exe
+
+# Runtime data (generated automatically on first run)
+students.txt
